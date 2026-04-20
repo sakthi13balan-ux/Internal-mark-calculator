@@ -1,0 +1,27 @@
+<div class="teacher-container">
+  <div class="card teacher-card">
+    <h2>Teacher Panel: Mark Entry</h2>
+
+    <div class="form-group">
+      <label>Student Full Name</label>
+      <input [(ngModel)]="name">
+    </div>
+
+    <div class="marks-grid">
+      <div class="form-group">
+        <label>Angular</label>
+        <input type="number" [(ngModel)]="m1">
+      </div>
+      <div class="form-group">
+        <label>React</label>
+        <input type="number" [(ngModel)]="m2">
+      </div>
+      <div class="form-group">
+        <label>MongoDB</label>
+        <input type="number" [(ngModel)]="m3">
+      </div>
+    </div>
+
+    <button class="submit-btn" (click)="submitMarks()">Submit Marks</button>
+  </div>
+</div>
